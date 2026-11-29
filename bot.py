@@ -3,12 +3,19 @@ import os
 from pathlib import Path
 from difflib import SequenceMatcher
 
-from groq import AsyncGroq
+import httpx
 from telegram import Update, InputMediaPhoto
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+AGENT_ROUTER_API_KEY = os.environ.get("AGENT_ROUTER_API_KEY", "")
+AI_API_KEY = os.environ.get("AI_API_KEY", "") or AGENT_ROUTER_API_KEY or GROQ_API_KEY
+AI_BASE_URL = os.environ.get(
+    "AI_BASE_URL",
+    "https://agentrouter.org/v1" if AGENT_ROUTER_API_KEY else "https://api.groq.com/openai/v1",
+).rstrip("/")
+AI_MODEL = os.environ.get("AI_MODEL", "llama-3.1-8b-instant")
 PHOTOS_JSON = Path(__file__).parent / "photos.json"
 
 _catalog = None
@@ -165,10 +172,9 @@ def offline_content(matches, task):
 
 
 async def ask_ai(text: str, history: list, matches=None, task="general") -> str:
-    if not GROQ_API_KEY:
+    if not AI_API_KEY:
         return offline_content(matches, task)
     try:
-        client = AsyncGroq(api_key=GROQ_API_KEY)
         catalog_desc = build_catalog_description()
         task_instructions = {
             "description": (
@@ -205,13 +211,23 @@ async def ask_ai(text: str, history: list, matches=None, task="general") -> str:
             messages.append({"role": "assistant" if role == "model" else role, "content": msg})
         messages.append({"role": "user", "content": text})
 
-        response = await client.chat.completions.create(
-            model="llama-3.1-8b-instant",
-            messages=messages,
-            max_tokens=512,
-            temperature=0.7,
-        )
-        return response.choices[0].message.content
+        async with httpx.AsyncClient(timeout=60.0) as client:
+            response = await client.post(
+                f"{AI_BASE_URL}/chat/completions",
+                headers={
+                    "Authorization": f"Bearer {AI_API_KEY}",
+                    "Content-Type": "application/json",
+                },
+                json={
+                    "model": AI_MODEL,
+                    "messages": messages,
+                    "max_tokens": 512,
+                    "temperature": 0.7,
+                },
+            )
+            response.raise_for_status()
+            data = response.json()
+        return data["choices"][0]["message"]["content"]
     except Exception as e:
         return "Не удалось связаться с ИИ. Попробуй ещё раз позже.\n\n" + offline_content(matches, task)
 
