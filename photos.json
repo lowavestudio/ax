@@ -1,0 +1,696 @@
+{
+  "БРАСЛЕТЫ/Браслет Белый узелок": {
+    "name": "Браслет Белый узелок",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_4bidT5h_tKrQrFoMNXKK8rsAAposaxv9xmBIEKu1rAL6kXsBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_4Z5cs6PSXBO2n0rNK8uCBccAAp4saxv9xmBIGbkyPz0XF1UBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_4ZyozdNqt0Q_DuSJYH64c6sAApssaxv9xmBIhIeBiPQPtlUBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_4UzHYatIHEewgIW7K_Q4nWYAApwsaxv9xmBIr58n54NzgrgBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_4TLK81nviHBzYOocu6Vp2b8AAp0saxv9xmBI96EoYtMvUg0BAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Благодарность золотистый": {
+    "name": "Браслет Благодарность золотистый",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_45nzHgABvbX3SIvjW-UajIS9AAKfLGsb_cZgSM3CrEG-psnSAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawv_4-8WBMyIt4wekgqjSP-cZ-UAAqAsaxv9xmBIzQkeEy_-Xm8BAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Благодарность серебристая": {
+    "name": "Браслет Благодарность серебристая",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_5KLOQ8zRLFiw9gx5H757LOEAAqQsaxv9xmBI2MZYkSuy3p0BAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_5PXecBHTx-DR75e8fh5rws4AAqMsaxv9xmBImZULlZgzTbsBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_5DZrxBC7oFbqZbGn56GysVsAAqIsaxv9xmBIuzZneVbf4_kBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_5D4W97_-fkkWk275VDGmuX0AAqEsaxv9xmBIaNWhh2bk0GgBAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Откровение": {
+    "name": "Браслет Откровение",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_5XuMc5yYWPkwIu5Kh7potxsAAqgsaxv9xmBIAtL7yJME8vsBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_5aSwATgAATirCCoyUX9Wh0WJAAKlLGsb_cZgSMN8JFfPhrVIAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawv_5W3uMhjoMqGS4fJN-SjUbWkAAqYsaxv9xmBIJ8S9nu9JlAIBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_5Tybjat-aXC8T4cLJQABXp82AAKnLGsb_cZgSDXwIDiBhgy3AQADAgADdwADPQQ"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Розовый узелок": {
+    "name": "Браслет Розовый узелок",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_522TfzRYFCYaEwL53t6Vm6sAAqksaxv9xmBIAlTHyNSQgDQBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_5-iI6VH6Z6b5Urt4o_uWfcIAAqosaxv9xmBIgpJqtAAB4YfRAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawv_57djhzoOmk5MpvmA9KirS0gAAqwsaxv9xmBIgkt131eW7QcBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_5xO88LyCjUYfuT2PPpWsasMAAqssaxv9xmBIlv00S_GoxvEBAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Серебро золото": {
+    "name": "Браслет Серебро золото",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_6MUi2Px2lR2Lgdc5dOdyjNQAAq0saxv9xmBICX-FV0sawDEBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_6BnjTBrn1g5nvNzXKfC3sdwAAq4saxv9xmBIqkQcJdkdnWIBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_6GIBN3GnlPCmmgbQoaQmWIkAAq8saxv9xmBINjxeOE4RaTwBAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Спектр": {
+    "name": "Браслет Спектр",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxkDAAMaawv_7HRtg9zhGgSm7s1cEmSNaVQAArIsaxv9xmBIfD5TPs_tAucBAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Узелок красный": {
+    "name": "Браслет Узелок красный",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_7eA3-KDuD2kWUV7RGZ4IYMsAArQsaxv9xmBICn-eNbOwVXoBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_7fMcr2eO1f7KpNkp0UypJl8AArUsaxv9xmBIrxiFgXt5zvwBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_7VkHAq5GfkbzbZta-zNt-rUAArYsaxv9xmBIvoMEzV8ENu0BAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_7XsumEMeOVRDT6zkb80olGsAArMsaxv9xmBIt7_oqKIzP6wBAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Флирт": {
+    "name": "Браслет Флирт",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_7qhkw2aMnNfYElXE1iBRlLYAArksaxv9xmBI6tp40z6wM98BAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_7nm0FRGLNPard_-qzuUNKTIAArgsaxv9xmBI6eSIxzbT07gBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_7nXN3mDGm5DMsk0OghYiH9YAArcsaxv9xmBIH_E9EqYSAbUBAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Хрустальный блеск": {
+    "name": "Браслет Хрустальный блеск",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_71zDlaYBIfsGAAFK5iFSUyZaAAK6LGsb_cZgSDiXSLAW6iDdAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawv_76kkqxcddDtE5GGSausZjGYAArssaxv9xmBIUphTGMSOF4cBAAMCAAN3AAM9BA"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Черный узелок": {
+    "name": "Браслет Черный узелок",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_8GZHZo-e-uNY9-5mi4urPvoAArwsaxv9xmBIWbM-xwRFwbUBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_8C9hOgFBLlt43z6RdVOL-vMAAr0saxv9xmBIE4KHxkibX0wBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_8J0V-3d9-u4HAi-Oh7_fqq0AAr4saxv9xmBIv0a22L1FT1EBAAMCAAN3AAM9BA"
+    ]
+  },
+  "ЗАКОЛКИ/Заколка Розовое Вино": {
+    "name": "Заколка Розовое Вино",
+    "category": "ЗАКОЛКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_8ju18CoT9420MObivLMgFh8AAsAsaxv9xmBIpghJ5bQiLa4BAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_8i7nL5tP5gdC71cQCMWae-sAAsEsaxv9xmBISAABxkVj_uUyAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawv_8pqc0ttwO6oK5LmkUGs6K5sAAr8saxv9xmBIKgSXXHVC5DQBAAMCAAN3AAM9BA"
+    ]
+  },
+  "ЗАКОЛКИ/Заколки Белое вино": {
+    "name": "Заколки Белое вино",
+    "category": "ЗАКОЛКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_882MmfoxMC_ET68SjLcDAAHOAALDLGsb_cZgSOmMSA4pB7CZAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawv_8wfEyfStpKCvmBSLIFjWgKgAAsIsaxv9xmBIOue_Zim8uvUBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_9K-oruqBY358G0XJPhvn9bEAAsQsaxv9xmBIksIjc7oDofgBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_9B-2uw51xx7wpwlJX9W2z_YAAsUsaxv9xmBI9XiUdYNPcGcBAAMCAAN3AAM9BA"
+    ]
+  },
+  "КААФЫ/Кааф Море внутри меня": {
+    "name": "Кааф Море внутри меня",
+    "category": "КААФЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_9TP8CDRXBSnP7HFoYyt7SwADyCxrG_3GYEgJt_z7Xq9YRwEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawv_9ayaa9D76CAj6yysAczWDqwAAscsaxv9xmBIGJstkmMvkdYBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_9ciMEUZz2Sc3_uhW5FsDygIAAsYsaxv9xmBIwklA6K-0iCYBAAMCAAN3AAM9BA"
+    ]
+  },
+  "КААФЫ/Кааф Свобода": {
+    "name": "Кааф Свобода",
+    "category": "КААФЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawv_95K5LyHT2cZ2_rqSYRElDWEAAsosaxv9xmBIUgRnxvrryvUBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_980ZnYLilVk2wTQSLDYTM6sAAsssaxv9xmBIyNgrdr9wwkABAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_91EScDPxpSgqGbxqYkKKLIcAAswsaxv9xmBIEtP3yk4guWsBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_99qJPMJMw8cMnhqllp9i4sQAAsksaxv9xmBI7IZ49IZ8yRUBAAMCAAN3AAM9BA"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Вдохновение золотистое": {
+    "name": "Кольцо Вдохновение золотистое",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawv_-IbPJXcoSZ9wnYnlQOvFhjYAAs0saxv9xmBIFyI63jZyiKsBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_-BnMu4CDL8RP-CYGmFwE8DkAAs4saxv9xmBIl7cX_DJTq34BAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_-EGm1y6cbqnOrP4VX19COIwAAs8saxv9xmBImau1_u7zEzABAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_-F5UjMZHuHZaUpfHAfz3HigAAtAsaxv9xmBINfdOmqHoYdcBAAMCAAN3AAM9BA"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Вдохновение серебро": {
+    "name": "Кольцо Вдохновение серебро",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawv_-pGMAsGkVwqAutwOmyO0QHYAAtIsaxv9xmBIJUVJA6KSQEcBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_-vxUUJlvL6btg48JBdAjr5IAAtEsaxv9xmBIh10lVyy3EuQBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_-hk1qoki7-Z6ptaFpjLirxAAAtMsaxv9xmBIjiDZF7ZyjgIBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv_-pw3RXzD1XgweesOck_bwggAAtQsaxv9xmBII98lg8LeZMwBAAMCAAN3AAM9BA"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Голубой блик": {
+    "name": "Кольцо Голубой блик",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawv__oTfVLwVER29EUsb2hqCm_4AAtcsaxv9xmBI_n3-f_P0a_IBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawv__hgAAWFasyWSxl9kyC6jYlYNAALWLGsb_cZgSJYgXHOpAyX0AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawv__gMkNEIWFd6m_XBDcQKN20sAAtgsaxv9xmBI5-IVi0gM4KcBAAMCAAN3AAM9BA"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Грация": {
+    "name": "Кольцо Грация",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxkDAANAawv__9l0I0_RA1vUqSTsGyx6d3QAAtksaxv9xmBIcithYAUxRWIBAAMCAAN3AAM9BA"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Лира": {
+    "name": "Кольцо Лира",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAQEQZewqMLc8wnbng8IAASFLtAAC3CxrG_3GYEhVuqbjJkZwxwEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAAQEd2isW5qWv7Cz11TZz-hVCAALdLGsb_cZgSA04PQ5LdDT3AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQFA_wsI0RqexmEhh1hmJFakAALaLGsb_cZgSInj3SSRsbWNAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQGBXHRbaomH0ZbH3sdd6-4gAALbLGsb_cZgSPPYOxfSlXrBAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Лунный блик": {
+    "name": "Кольцо Лунный блик",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAQPpMu0vtQhPMq9XLDH9yH0pAALgLGsb_cZgSKt5uONBB2ZSAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQPQ7egFy5lLljxrSK1wITvzAALhLGsb_cZgSCwC4oO6miI2AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQOZOM4oSb-wMtLHKLLDWIxKAALfLGsb_cZgSPXoVBz31GQBAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Очарование": {
+    "name": "Кольцо Очарование",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAQSgBdEs15KzyU6X_bWjqnFcAALlLGsb_cZgSGlX6-GuoHMVAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQQ8iPmgxLGQjQyfXTVUBbN2AALkLGsb_cZgSIQT3qnMJl6OAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQS6EvTKoqxFOwQJbPB-fjXtAALjLGsb_cZgSOQe8eTp-7BjAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQSIyKIDfebeM_spfIlSdFx9AALiLGsb_cZgSKm7DpEX6k0rAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Очарование золотистое": {
+    "name": "Кольцо Очарование золотистое",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAQZntezFxaxfm-ScK9dn9GmlAALmLGsb_cZgSNFs_hIQOVVZAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQbGJN4G4KVm6v43y1oT0ma3AALoLGsb_cZgSA7ui8KMAXwkAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQZQGL7O6te-eJNKDqXR79cRAALnLGsb_cZgSJybG7q3i_DKAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQbci_KPzMIDfk4a8m3x9S_bAALpLGsb_cZgSFcnfqN9-ueSAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Очарование серебристое": {
+    "name": "Кольцо Очарование серебристое",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAQSIyKIDfebeM_spfIlSdFx9AALiLGsb_cZgSKm7DpEX6k0rAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQQ8iPmgxLGQjQyfXTVUBbN2AALkLGsb_cZgSIQT3qnMJl6OAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQfWoXBE60mjTcvRUeFzDWuxAALrLGsb_cZgSDRTpcvG13ECAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQdNmjw1LNHu4NaEgSxB-JCHAALqLGsb_cZgSPDAN9mpRMKLAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Радость": {
+    "name": "Кольцо Радость",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAQzNBXnB7quEVxxC8zOP6m8PAALxLGsb_cZgSET_qiCaW5dxAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQyiZ4w2I-_KhQ7cRs7QLu43AALwLGsb_cZgSMKBwmot-O8SAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQyGfLnONV1T7gJiA9iPTOW9AALvLGsb_cZgSEMv9nfU3KX_AQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Розовый блик": {
+    "name": "Кольцо Розовый блик",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAQ3JmPY7516wMNsWqsWR4nyTAALyLGsb_cZgSBrTeQiwq_FWAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQ12Trf91UAiG0mi1veSCxs7AALzLGsb_cZgSE6rWCfFPTyQAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQ3vb6p0SQABb8tRdzSz-zurRAAC9SxrG_3GYEitRxqFsKKTVgEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAAQ2jU95qy7x5Ri2PPtqQ7syaAAL0LGsb_cZgSBFSt8zTCHUIAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Романтика": {
+    "name": "Кольцо Романтика",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAQ8lrdOoYddjWCHm5JAb365HAAL4LGsb_cZgSNZb_PRl0ea2AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQ9PgHj78S06asmuGGZlbYPqAAL2LGsb_cZgSJcOkqO7ko6FAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQ-R8drm0z1Qw1yK8j608tBzAAL5LGsb_cZgSHprxgtRs5e9AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQ8YMpuklC6sY9yi-DLGqTGNAAL3LGsb_cZgSEygolHkLeivAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Серебристый блик": {
+    "name": "Кольцо Серебристый блик",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAREN_9ZITwABqMNLc3Fjx5VeagAC-yxrG_3GYEio6JXZflic3AEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAARHB58cFEtIhDyKhaU0BClkeAAL9LGsb_cZgSCBGxiRxEhN9AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARGqDrT5TZem1cJHy1ttP_VQAAL6LGsb_cZgSCorTwkHdd9OAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARHB1UuruhU_58W1ozQBadbhAAL8LGsb_cZgSB5Ly-kxJDRfAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Угольный блик": {
+    "name": "Кольцо Угольный блик",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAARN-bJw9eZyfci3otNvcNr_6AAL-LGsb_cZgSMmKi2LT7mAbAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARNfX6z2K8eLewXPHcuzOOo7AAL_LGsb_cZgSNk1WEq_DWQxAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARPJjz3mnOggTP5Z5bcseyeTAAMtaxv9xmBIjULD6BfwuwUBAAMCAAN3AAM9BA",
+      "AgACAgIAAxUHawwAARPyjbeUstGfI88wDsuM6HpcAAIBLWsb_cZgSOlPN3M1WLK5AQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Флюид": {
+    "name": "Кольцо Флюид",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAARSEy6zVwSHZPiaYMok-atCzAAIELWsb_cZgSD8MzQNfwDA-AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARTu1gOD_RMDaZ6EQV-O4mtwAAIFLWsb_cZgSKVmhz5ZgULDAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARQbIaHwQVB93s1o-oQZYqGeAAICLWsb_cZgSEnrb_Idp6igAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARRLA9BpEI1ScmkcsEe6gUVkAAIDLWsb_cZgSBf2ccqHt2fCAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Аквамарин": {
+    "name": "Подвеска Аквамарин",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAARZC_hqv4snFnMSjBZIn32BaAAIJLWsb_cZgSHspYPk6SabvAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARaihAABoOkGZ-xvLTfo2g49mgACBi1rG_3GYEgwFyCGB4Y9GAEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAARaINJkO095n8VxsNiwdsWg7AAIILWsb_cZgSNnDUzZzdjFAAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARb0HfWs_ww8-RX_TDMztpcKAAIHLWsb_cZgSLJm2Z20rxPEAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Бабл гам": {
+    "name": "Подвеска Бабл гам",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAARgOZbk7rpUaNubglNNLwkjXAAILLWsb_cZgSDVeppnREQxWAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARg1uoYthGh18YGi8Tu3o_W_AAIMLWsb_cZgSHGaL9YO492EAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARir2F2XZSNrt4kru5Zrje0PAAIKLWsb_cZgSO0zMDAsHL8UAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Загадка белая": {
+    "name": "Подвеска Загадка белая",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAARm2jGnlceZE2WDpDRAnmYVYAAIPLWsb_cZgSOTmxTqAiXdqAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARlaA2KJ6fsLuHOAcNiHUHsuAAINLWsb_cZgSKnKR7Vi0JQmAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARnwqvbKQb8IYUan3ctr3-dLAAIOLWsb_cZgSAx-7QRcZeFRAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Звездопад золотистый": {
+    "name": "Подвеска Звездопад золотистый",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAARpVwjiHmas1toDmWPbqAAE1YwACEi1rG_3GYEiLSGotDGO5MgEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAARp_JFoXRMV3IKes7lnFyCpiAAIRLWsb_cZgSBu6nEfbHJikAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARriCSCAuXz7C9iI9odtfZd1AAIQLWsb_cZgSL-uU9YQFy03AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAARoP7etAovbGtHbrBYMp5wflAAITLWsb_cZgSN70r19jLy-xAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Любовь нельзя скопировать": {
+    "name": "Подвеска Любовь нельзя скопировать",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAASN7YY-oyZ2gFXtEvqvcBeakAAIbLWsb_cZgSL5311jK44C-AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASNL8fUaphYp_TQ3eYjVuEt3AAIZLWsb_cZgSHjdEqLXt-xHAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASPSijWRyffXeS7tGG0MUHFcAAIaLWsb_cZgSLjrdvQEwSDHAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASOjydQIdgiLxS8D80LcpUPJAAIYLWsb_cZgSGYDZ6PQcfjOAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Мираж": {
+    "name": "Подвеска Мираж",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAASW5cMbwYbBhcj6HAAGtGNlCEgACHy1rG_3GYEgVpmP2ypUUZwEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAASWbUWGqcHi1Vu-ejLcGU_tRAAIcLWsb_cZgSGXHdsyafTacAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASVpaoUWvoxPZkkJXlBpVS1BAAIdLWsb_cZgSFej7utgyajvAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASXSidrDExbS2eUytqTP6SF1AAIeLWsb_cZgSMgaYTU9T04NAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Розовая загадка": {
+    "name": "Подвеска Розовая загадка",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAScgEXjxMOr_bm83XiMjqT8uAAIiLWsb_cZgSC45je0h1LLMAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASef8WJfbRjV6naBDBNYE9R5AAIjLWsb_cZgSLgCJfWpQaM4AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASe7v2QQepJgL6lCGL-w5RmEAAIhLWsb_cZgSMiGg-LL-hIDAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASfoF4AfxqNhzwjoebPnKxOYAAIgLWsb_cZgSFt__T1SMQXBAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Серебристый звездопад": {
+    "name": "Подвеска Серебристый звездопад",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAASjqDobSrvKioLd8vBpM_lziAAIkLWsb_cZgSLQUhDj0VQutAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASgaMFSYPPuGcifpQbes5-X2AAInLWsb_cZgSCiM3ONa3_iyAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASjVX7Q3nE97tE4332a3eN8nAAIlLWsb_cZgSNZpaDiYSI7qAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASiXgb14lZ-EkbT-CHqzi9pwAAImLWsb_cZgSP-3rvxCYvVTAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Совершенность золотистая": {
+    "name": "Подвеска Совершенность золотистая",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAASr2lF37lPJ2R7Ll7fSY5hMZAAIqLWsb_cZgSPdvdjdGgxAHAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASrsrjlQNwABv2Z6v6ifJrnf-gACLS1rG_3GYEgQtmAZ8fFdjAEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAASpABWauvf3W-fgBHGKnSObMAAIrLWsb_cZgSKg7PB2SIiAFAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASqRLYebbwpoEiD4V3MWGbFIAAIsLWsb_cZgSA7s_mT0pW40AQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Совершенность серебристая": {
+    "name": "Подвеска Совершенность серебристая",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAASxlbORQK5rJ0PNu2Eq3buDIAAIuLWsb_cZgSIJES-gw8vtSAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASwQ6hATzZg-5LW2E-V-VIovAAIxLWsb_cZgSNc9e95SAT9_AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASziq4b4CMNVyCEdVJpJG7WSAAIwLWsb_cZgSD2a6VvkPsGkAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAASx_yTaIAYJgJrCORmB707-mAAIvLWsb_cZgSDnqb8oikmbHAQADAgADdwADPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Феномен": {
+    "name": "Подвеска Феномен",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAS4HmJNADiuaTKsGfKgMoPHaAAI0LWsb_cZgSBZJHiPBjerfAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAS49UrjEfbGoiRkAAcZIYT1qYgACMi1rG_3GYEhsO_qG6pyQUwEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAAS7Lovm9keUp83X-EBBPXhZpAAIzLWsb_cZgSN19fJ0ZB-ggAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAS59LV2efygWixn4c5S39nIPAAI1LWsb_cZgSCkB5S1dzSsuAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Безупречность белая": {
+    "name": "Серьги Безупречность белая",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAATL5VEARP7uNNo9tk-Oj8fcXAAI7LWsb_cZgSDDJ_lWKf8zFAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATK-4-IacZ4zLmYt9OF6gpT3AAI5LWsb_cZgSAABSgYsUd0vMQEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAATLD1OGC9h2SuN_2wFSwVG1TAAI8LWsb_cZgSFV78ixSdiiUAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATKTRIwJuwoOkSRP3yVZbpDQAAI6LWsb_cZgSDedDTisEHy5AQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Безупречность золотистая": {
+    "name": "Серьги Безупречность золотистая",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAATTOHrzjHPX5cntVna3jKrspAAI-LWsb_cZgSIo9xdfWgOx1AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATR0W9_tsh07PRnzc5tyvvk4AAJALWsb_cZgSHMGTqphobgKAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATRd9E8jc2S0YiAJpuJ23tNzAAI9LWsb_cZgSMaNwk5mjgmhAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATSf_WD9jbs5uHDjPhahmX1NAAI_LWsb_cZgSFdZxy3IlGC7AQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Белое мерцание": {
+    "name": "Серьги Белое мерцание",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAATax4a1_5uHIe1pDChn9zYxxAAJCLWsb_cZgSCZiXViarQpyAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATY9-X2CIAI6ybH44gQNM5CLAAJBLWsb_cZgSBnGdX-wRlKRAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATbLwCEkC6v1j5AaJcmw4ZryAAJDLWsb_cZgSNvNO2_c3LcmAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATYcmB6pH-Lpe3HNjL-r2hmbAAJELWsb_cZgSFFeAhZJWo3cAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Детство": {
+    "name": "Серьги Детство",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAATuQ-bvMxMRwzkMoEY2Jr2bzAAJKLWsb_cZgSAFuP8hP2Sb-AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATsOxJ4VaVHdbv2ZxZDp5-BnAAJJLWsb_cZgSKATco3d5ZJOAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATtr2f4FBZjWQD4K7j3kQaxMAAJLLWsb_cZgSJj5JetMD0PcAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATulQyXmolokVEy_hDIAAeMBnQACSC1rG_3GYEi4_seMf9xWVwEAAwIAA3cAAz0E"
+    ]
+  },
+  "СЕРЬГИ/Серьги Интрига": {
+    "name": "Серьги Интрига",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAATylgq2xNGqlo8wZoH9URqRoAAJOLWsb_cZgSNBpq9SIq5aqAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATwnAdxtNNLGKnpxDD5N4T8YAAJQLWsb_cZgSNCZGZ3llJWJAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATxDdo9iGtwAAWER8WByYi2P6wACTC1rG_3GYEhr0xiRFGB9iwEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAATz4P71r0MZ4CNO3Oh7ihOLoAAJNLWsb_cZgSC0X8DmXBl46AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAATyNZfrQy2QuPGsOFJTf9rkRAAJPLWsb_cZgSFJeCESJMgZvAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Крестики золотистые": {
+    "name": "Серьги Крестики золотистые",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAUVRksO0oxQ7bEkdd1ugHV4kAAJXLWsb_cZgSIF2IT9kPjufAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUUDEX6fhx9y_VsdTLkYL32RAAJWLWsb_cZgSG8wQVY_11xWAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUbY6FIEw4Z_yPptCP2jqTHYAAJYLWsb_cZgSB9X8sZvoTI8AQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Легкость серебристая": {
+    "name": "Серьги Легкость серебристая",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAUcS4xw6y_wrwICtaWXwRBm9AAJcLWsb_cZgSM7kmHDs-HNqAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUfnXC88Gm4gL3OhbUOFjDlzAAJaLWsb_cZgSAABCFnulc2mIgEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAAUdUdFCUYYQrQKD8_oFnmT_AAAJeLWsb_cZgSPvOKU97qcgXAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUegSoSmlwkii-uN1mk4jpXgAAJfLWsb_cZgSEP0fVQdbmxsAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUfwnWeOnrcroIeqm4T-Pw-RAAJbLWsb_cZgSGkkPMQiUoToAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUckerZGEu30LsAmF87Sss7-AAJdLWsb_cZgSPIAASua2KWXegEAAwIAA3cAAz0E"
+    ]
+  },
+  "СЕРЬГИ/Серьги Леденец": {
+    "name": "Серьги Леденец",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAUmy_uB3itF5ukrMI93NLzZpAAJgLWsb_cZgSHr3WqiHzGCmAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUm7xSPk09nG6B_8dT86V7ipAAJhLWsb_cZgSG-yWwLacpRhAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUkjmYTjBugK2U6mAAExltC0rAACZC1rG_3GYEjsTzjg9nYCeQEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAAUksfsIzqAW5u3QUnfV-9MPaAAJjLWsb_cZgSEGixK8BV1udAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUkUtso9iiQTZpTdG525oE_nAAJiLWsb_cZgSIzQWxZ_LnRbAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Любовь нельзя скопировать": {
+    "name": "Серьги Любовь нельзя скопировать",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAUvbpd2pK8WsUf23ieluLrA5AAJmLWsb_cZgSHakHEPjLQdIAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUvNcqbTF22wYlaVQAV5Yy7QAAJnLWsb_cZgSDPChOuvgTTHAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUt0uojUjLQ2tSLO6HMrSmEHAAJlLWsb_cZgSMTCm2TzFIJbAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Милый кролик": {
+    "name": "Серьги Милый кролик",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAUzvbnHepuPXMk06IUuBGyzmAAJoLWsb_cZgSG9MsXN4Xg9pAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUzKGMih381kpBCtmPqpIfToAAJrLWsb_cZgSHYZZ5Emrj3YAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUzNeZ3kMqNnspmEjYd-iDnmAAJqLWsb_cZgSDPjNpMo-wEbAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAUwRBHtsIuR_2JCWxnrXj0aDAAJpLWsb_cZgSCBet2m-twYtAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Морские Грезы серебристые": {
+    "name": "Серьги Морские Грезы серебристые",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAU5mxSSqzy8U4CaOgOVytNvIAAJuLWsb_cZgSOXqTAbnj5LdAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAU4LnNLlKxvFzxUE74h_LU7VAAJsLWsb_cZgSLllig5MNyKpAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAU7t3TEG_MpXEk1Z8es1aaf7AAJtLWsb_cZgSIvFA7bzW_deAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Мудрость": {
+    "name": "Серьги Мудрость",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAU_El629JpbMzG7wxa9As0-nAAJvLWsb_cZgSM6cCQH85tm9AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAU9qlDfI4P_1-_yzwoqiZAlZAAJwLWsb_cZgSLn_i0XT3Em_AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAU98muxiPL0RPcVmOptr9KKUAAJxLWsb_cZgSLmEDo8qXhx2AQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Мудрость серебристая": {
+    "name": "Серьги Мудрость серебристая",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAVAHIZUoDVrNTmfC-A1RNzhGAAJyLWsb_cZgSIO0hb_GbDC8AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAVCP0StyTRF4a6HOi1vrkYHXAAJ0LWsb_cZgSE5e2ZmQ5CelAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAVA-qnNY9eelIKAqNA1_L6WmAAJzLWsb_cZgSIDyFkHm7H1QAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Первая любовь": {
+    "name": "Серьги Первая любовь",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAVinN4ZZ49x1-XlFspuKKGVFAAJ9LWsb_cZgSPwVm10evkRmAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAViqDBg6UHKgcHr17f-yZ7yxAAJ_LWsb_cZgSN1SU1byj9SNAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAVjQ7w1gokXFpinDfLAmJCWKAAJ-LWsb_cZgSBc8KjRLD8-xAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAVi3i6JjLASkSu0k77xnyAGVAAJ8LWsb_cZgSH74Eh0s3cl4AQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Подруги": {
+    "name": "Серьги Подруги",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAV8HSi7iPi7E_HZJLie-_kAxAAKHLWsb_cZgSEzai9SH6HctAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAV_Xi31Bf0ndqn5sfc8pK7aLAAKILWsb_cZgSLpMVgyp8hw9AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAV-AfYDZgwmpDN2TwLOUrsjcAAKJLWsb_cZgSDBx1PS5MGdGAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Свобода серебро": {
+    "name": "Серьги Свобода серебро",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAWDvQ89JIfNqbtk0kLsXd2FxAAKMLWsb_cZgSEPctqgZ1pbqAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAWDix8zVXUeftpzUopWZyk-HAAKOLWsb_cZgSEgAAV5ZFPw0OQEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAAWC1ipj0HSe_kT8cnPgSbqsRAAKLLWsb_cZgSE-x1Y5hP5IJAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAWC1NHYgeVyusE-BjMoraP4vAAKNLWsb_cZgSAk6iXcbqJ-DAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAWD3qmPw2Wi9SHFTG4kL4Y8UAAKKLWsb_cZgSPR-mbkenOdYAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Черное мерцание": {
+    "name": "Серьги Черное мерцание",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAWFr2Da8N-jkDWmkyH8EGpwHAAKQLWsb_cZgSJub4m9N3ivCAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAWH7ZJjSxbXkVxlE8nAcdh0ZAAKPLWsb_cZgSMgMKt-i8Vj6AQADAgADdwADPQQ"
+    ]
+  },
+  "БРАСЛЕТЫ/Браслет Серебрянные звенья": {
+    "name": "Браслет Серебрянные звенья",
+    "category": "БРАСЛЕТЫ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAY2IdmJ6aBsao9vTbCrgC-91AAKwLGsb_cZgSBCH2kEaeqmmAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAPXawwAAY-mf9mGaZtlRem6lvAwohxcAAIaqQAC_cZgSDJm6nee6r6FPQQ",
+      "BQACAgIAAxkDAAPYawwAAZAVYklMoPVH5nn0UQjuVP45AAIbqQAC_cZgSLyDEv9UX2SKPQQ",
+      "AgACAgIAAxkDAAPZawwAAZGE13mGG0Lx_8lf22d0vrhBAAKxLGsb_cZgSOH8mUnLnGkYAQADAgADdwADPQQ"
+    ]
+  },
+  "КОЛЬЦА/Кольцо Гармония": {
+    "name": "Кольцо Гармония",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "BQACAgIAAxkDAAPaawwAAZTpHz3OvhlJKC0cUY_PFDevAAIcqQAC_cZgSHLR_DozAsuEPQQ",
+      "BQACAgIAAxkDAAPbawwAAZV95__x0YUSxFGrPUopG6OzAAIdqQAC_cZgSHpKYRRb6xMNPQQ",
+      "AgACAgIAAxkDAAPcawwAAZYj0dZ1Uf3glXjuQCXyRoeiAALVLGsb_cZgSM8tijrgaXi7AQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAPdawwAAZg6RikqV-YAAeKysWpVVKUy8wACHqkAAv3GYEjHoMvNVr880z0E"
+    ]
+  },
+  "КОЛЬЦА/Кольцо По-любви": {
+    "name": "Кольцо По-любви",
+    "category": "КОЛЬЦА",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAZq-GBxgbfigPouSCL4mZ29JAALtLGsb_cZgSEom1JXBOB0yAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAZpHRbHYqlKdiNkggurs1vkOAALuLGsb_cZgSFHu-xn_A3IwAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAQkmzrlnRPZEOw49Wxx8mutNAALsLGsb_cZgSKwi5XB1VaG9AQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAPhawwAAZ6riUvJ9eAAAXK3CLUOutChHAACIKkAAv3GYEhrCiPozOPLlj0E"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Искушение золотой": {
+    "name": "Подвеска Искушение золотой",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxkDAAPiawwAAaG2deaBDuS2enrZjmARsEz5AAIVLWsb_cZgSJF_0Qf7EeETAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAaACjnZWC-X7BTgyFYBxTuzxAAIULWsb_cZgSGhYMfma09CmAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAPkawwAAaP7TjeIoVa2LSjsBFtpTwWfAAIhqQAC_cZgSH4dF4vtuI9BPQQ",
+      "BQACAgIAAxkDAAPlawwAAaTWVeSFDFFyLGQC3MeSBJ58AAIiqQAC_cZgSJzrQRaV_bcdPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Искушение серебристый": {
+    "name": "Подвеска Искушение серебристый",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAASBMAwSy-s7bhe7TnGY3679vAAIWLWsb_cZgSNtA7r3D6ZbDAQADAgADdwADPQQ",
+      "AgACAgIAAxkDAAPnawwAAafaxF5bQG5V3GuebrcZ8odAAAIXLWsb_cZgSGtjT0RITifJAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAPoawwAAaiuHD4_gz5sOnBbVewvW4_HAAIjqQAC_cZgSL75uTYOH5DPPQQ",
+      "BQACAgIAAxkDAAPpawwAAar66zuN9Rde1mxyN9RA-OsiAAIkqQAC_cZgSJ1o3hV7gRAaPQQ"
+    ]
+  },
+  "ПОДВЕСКИ/Подвеска Чувства": {
+    "name": "Подвеска Чувства",
+    "category": "ПОДВЕСКИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAavocAysFudPMV2z71Hby0TCAAI3LWsb_cZgSClek74eOfd5AQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAPrawwAAa3qX50dYKTBq8PXCAlgfqKJAAIlqQAC_cZgSBS3VqARDPs5PQQ",
+      "BQACAgIAAxkDAAPsawwAAa0_oA0D4pkk_0NtAsm_dK1CAAImqQAC_cZgSNNp5sYKOZFQPQQ",
+      "AgACAgIAAxkDAAPtawwAAa-Cengnw3NtKLkLuvF78AMjAAI4LWsb_cZgSAMODbge05SzAQADAgADdwADPQQ",
+      "AgACAgIAAxkDAAPuawwAAa_sDkkC2bR4oInADadgK5DxAAI2LWsb_cZgSEr7SpAIihpHAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Глянец": {
+    "name": "Серьги Глянец",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "BQACAgIAAxkDAAPvawwAAbLUl0WLeh08oKlud3CIdJY-AAInqQAC_cZgSMnT3PWDO1-nPQQ",
+      "BQACAgIAAxkDAAPwawwAAbTr-N8ROHj_gScCCihnixArAAIoqQAC_cZgSJTMUuuCGCStPQQ",
+      "AgACAgIAAxkDAAPxawwAAbVidoxtys3fMVvsAAEJ5387AQACRy1rG_3GYEgiV2ub6oqhbwEAAwIAA3cAAz0E",
+      "AgACAgIAAxkDAAPyawwAAbVOL04AARQ0Thbhx3mdytLLYgACRS1rG_3GYEjmlGUCHeX9aAEAAwIAA3cAAz0E",
+      "AgACAgIAAxkDAAPzawwAAbYfN4soospDg2NlLhQDJhbQAAJGLWsb_cZgSLSbKYp7L08aAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Коралл золотистые": {
+    "name": "Серьги Коралл золотистые",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAbnUQLajKTDDbhuJkAkD-MweAAJSLWsb_cZgSFV2McyLlJ0QAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAblgSa6jBXHoA6wbhox5qnruAAJRLWsb_cZgSFeFPDGubimNAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAP2awwAAb9CWjXsgD8boBmicxcUuoMuAAIqqQAC_cZgSNItQLphtQqWPQQ",
+      "BQACAgIAAxkDAAP3awwAAcEB4eu4PK5GgVg8KF0f5MoFAAIrqQAC_cZgSC-98LlbnNH0PQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Коралл серебристые": {
+    "name": "Серьги Коралл серебристые",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAcXtG6obnCqAJzymP9MsiguFAAJULWsb_cZgSASH9xlrHKL4AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAcVifZp8HMpsnLhu7962CYxmAAJVLWsb_cZgSPrjz4zi7wiRAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAP6awwAAccdq1U4Sa4-bk690BFQc8k1AAIsqQAC_cZgSPHjz5orf53APQQ",
+      "BQACAgIAAxkDAAP7awwAAcrx4xnWGQ1VnTX1getMGSYiAAItqQAC_cZgSAcs1lnNsOLBPQQ",
+      "AgACAgIAAxUHawwAAcXZtqAUIu9GAlkiqsLPtVIjAAJTLWsb_cZgSCyB23_T19JjAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Мятое золото": {
+    "name": "Серьги Мятое золото",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAc2LKSs7sB5oHuRQSHwgjBqpAAJ1LWsb_cZgSHfYlphm_hGGAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAc0yfdXUPMemmnvp2wmnZqHeAAJ2LWsb_cZgSMA4aDqTUmZ8AQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAc2d_EMvzJAmIf4LlqyFLqXrAAJ4LWsb_cZgSHjHdaO2pU6eAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAIBAAFrDAAB0G_ACjSkSYwAAWy1QzFzkaB5AAIvqQAC_cZgSCcZBHUC9NYZPQQ",
+      "AgACAgIAAxUHawwAAc1kmGoBj-5IXUevtPL0vYf9AAJ3LWsb_cZgSBaIQNeMIbY7AQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Мятое серебро": {
+    "name": "Серьги Мятое серебро",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAdI9PD26ZhRPdUCAGtE8a-8OAAJ6LWsb_cZgSL-2mUu8FMIcAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAIBA2sMAAHV6bR0_hmhx1nPFZO0VyM3jwACMKkAAv3GYEibdcVcgiEi2j0E",
+      "AgACAgIAAxUHawwAAdJCLlp4aNZr7r90qm1javbzAAJ7LWsb_cZgSMBndNG9ZvLiAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAIBBWsMAAHXvfgT0TlAfWRG6Bs380bgSwACMakAAv3GYEg9dHjyuIbzJz0E",
+      "AgACAgIAAxUHawwAAdI6T5LPRdPfrl3zcEOEDMz-AAJ5LWsb_cZgSLjgj2YPgxByAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Пластика золотистое": {
+    "name": "Серьги Пластика золотистое",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAdmOB3ciquKzzrTrDmynDV7KAAKALWsb_cZgSIF7QYTGPZ1uAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAIBCGsMAAHaHVl2e_tb4yCB4fUekqvmXAACMqkAAv3GYEignN0UJhsF4D0E",
+      "AgACAgIAAxUHawwAAdn3tAym5emz93e3cyUx2njoAAKCLWsb_cZgSOz_NwwNhEfUAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAdnOIwYIqSDBfvljIeTFNKmMAAKBLWsb_cZgSGZA2FLEL9fTAQADAgADdwADPQQ"
+    ]
+  },
+  "СЕРЬГИ/Серьги Пластика серебристые": {
+    "name": "Серьги Пластика серебристые",
+    "category": "СЕРЬГИ",
+    "file_ids": [
+      "AgACAgIAAxUHawwAAd3CxW-WKOl_GvCc4izHpP2yAAKELWsb_cZgSHps_JVCd4lNAQADAgADdwADPQQ",
+      "AgACAgIAAxUHawwAAd3II5nDrT3VZBK_9eiwbSWgAAKGLWsb_cZgSBnVdq_RGQmFAQADAgADdwADPQQ",
+      "BQACAgIAAxkDAAIBDWsMAAHfbhL-mRacLjMzErOJJt2rJAACNKkAAv3GYEi7ffr8tmujyz0E",
+      "AgACAgIAAxkDAAIBDmsMAAHfZ476PSLC9FMfxRl0LdMPYwAChS1rG_3GYEhzVHdg-eay3wEAAwIAA3cAAz0E",
+      "AgACAgIAAxUHawwAAd0WJN9ngCgs4TCpVj2QCBWkAAKDLWsb_cZgSKXCn2KytYVjAQADAgADdwADPQQ"
+    ]
+  }
+}

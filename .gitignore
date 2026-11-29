@@ -1,0 +1,4 @@
+photos.json — загружается отдельным скриптом upload_photos.py
+*.pyc
+__pycache__/
+.env
