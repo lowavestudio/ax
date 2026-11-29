@@ -125,6 +125,21 @@ def product_context(matches):
 
 def offline_content(matches, task):
     """Полезный fallback: работает даже до добавления ключа внешнего ИИ."""
+    if task == "hashtags":
+        if not matches:
+            return "#украшения #аксессуары #стиль #мода #образ #подарок #ахчудесно"
+        _, _, item = matches[0]
+        name = item["name"].lower().replace(" ", "")
+        category = item["category"].lower().replace(" ", "")
+        return (
+            f"#{name} #{category} #украшения #аксессуары #стиль "
+            "#мода #образ #подарок #ахчудесно"
+        )
+    if task == "translate":
+        return (
+            "Для перевода на английский нужен GROQ_API_KEY. "
+            "Добавь бесплатный ключ в Railway Variables — после этого команда /en будет работать."
+        )
     if not matches:
         return (
             "Чтобы создать текст по товару, напиши его название из каталога.\n"
@@ -165,6 +180,16 @@ async def ask_ai(text: str, history: list, matches=None, task="general") -> str:
                 "основной текст до 1200 знаков, призыв к действию и 5–8 уместных хэштегов. "
                 "Не используй Markdown и не выдумывай цену или состав."
             ),
+            "hashtags": (
+                "Создай 15 релевантных хэштегов для продвижения товара. "
+                "Выведи только хэштеги через пробел, без пояснений. "
+                "Используй русский язык, название товара и тематику украшений."
+            ),
+            "translate": (
+                "Переведи текст пользователя на естественный английский язык. "
+                "Сохрани рекламный стиль, название товара и смысл. "
+                "Не добавляй новых характеристик и верни только перевод."
+            ),
             "general": "Ответь на вопрос по существу и предложи практичный следующий шаг.",
         }
         system = (
@@ -193,7 +218,11 @@ async def ask_ai(text: str, history: list, matches=None, task="general") -> str:
 
 async def content_command(update: Update, context: ContextTypes.DEFAULT_TYPE, task: str):
     argument = " ".join(context.args).strip()
-    command = "/describe" if task == "description" else "/instagram"
+    command = {
+        "description": "/describe",
+        "instagram": "/instagram",
+        "hashtags": "/hashtags",
+    }.get(task, "/describe")
     if not argument:
         await update.message.reply_text(
             f"Напиши название товара после команды, например:\n{command} Мятое золото"
@@ -237,6 +266,10 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "- подбери что-то серебристое\n"
         "- расскажи про Мятое золото\n\n"
         "/list — все украшения\n"
+        "/describe Товар — описание товара\n"
+        "/instagram Товар — пост для Instagram\n"
+        "/hashtags Товар — хэштеги\n"
+        "/en Текст — перевод на английский\n"
         "/clear — очистить историю диалога"
     )
 
@@ -252,6 +285,27 @@ async def describe_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 async def instagram_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await content_command(update, context, "instagram")
+
+
+async def hashtags_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    await content_command(update, context, "hashtags")
+
+
+async def translate_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    text = " ".join(context.args).strip()
+    if not text:
+        await update.message.reply_text(
+            "Напиши текст после команды, например:\n"
+            "/en Нежные серьги для особенного образа"
+        )
+        return
+    matches = find_product_in_request(text)
+    if not matches or matches[0][0] < 1.5:
+        matches = []
+    await update.message.chat.send_action("typing")
+    await update.message.reply_text(
+        await ask_ai(text, [], matches=matches, task="translate")
+    )
 
 
 async def list_all(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -316,11 +370,17 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.chat.send_action("typing")
     history = context.user_data["history"]
     lower_text = text.lower()
-    task = "instagram" if any(word in lower_text for word in (
+    task = "translate" if any(word in lower_text for word in (
+        "переведи", "перевод", "на английский", "английский", "translate"
+    )) else "hashtags" if any(word in lower_text for word in (
+        "хэштег", "хештег", "hashtags"
+    )) else "instagram" if any(word in lower_text for word in (
         "instagram", "инстаграм", "инсту", "пост", "публикац"
     )) else "description" if any(word in lower_text for word in (
         "описание", "опиши товар", "карточк"
     )) else "general"
+    if task == "translate" and (not matches or matches[0][0] < 1.5):
+        matches = []
     answer = await ask_ai(text, history, matches=matches, task=task)
 
     # Сохраняем в историю
@@ -347,6 +407,8 @@ def main():
     app.add_handler(CommandHandler("clear", clear_cmd))
     app.add_handler(CommandHandler("describe", describe_cmd))
     app.add_handler(CommandHandler("instagram", instagram_cmd))
+    app.add_handler(CommandHandler("hashtags", hashtags_cmd))
+    app.add_handler(CommandHandler("en", translate_cmd))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_message))
     print("Бот с ИИ запущен!")
     app.run_polling(drop_pending_updates=True)
