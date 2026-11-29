@@ -3,16 +3,15 @@ import os
 from pathlib import Path
 from difflib import SequenceMatcher
 
-import google.generativeai as genai
+from groq import AsyncGroq
 from telegram import Update, InputMediaPhoto
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
 PHOTOS_JSON = Path(__file__).parent / "photos.json"
 
 _catalog = None
-_gemini_model = None
 
 
 def load_catalog():
@@ -21,14 +20,6 @@ def load_catalog():
         with open(PHOTOS_JSON, encoding="utf-8") as f:
             _catalog = json.load(f)
     return _catalog
-
-
-def get_gemini_model():
-    global _gemini_model
-    if _gemini_model is None and GEMINI_API_KEY:
-        genai.configure(api_key=GEMINI_API_KEY)
-        _gemini_model = genai.GenerativeModel("gemini-1.5-flash")
-    return _gemini_model
 
 
 def build_catalog_description():
@@ -98,21 +89,25 @@ def looks_like_search(text: str) -> bool:
 
 
 async def ask_ai(text: str, history: list) -> str:
-    model = get_gemini_model()
-    if not model:
-        return "ИИ-помощник не настроен. Добавь GEMINI_API_KEY в переменные Railway."
+    if not GROQ_API_KEY:
+        return "ИИ-помощник не настроен. Добавь GROQ_API_KEY в переменные Railway."
     try:
+        client = AsyncGroq(api_key=GROQ_API_KEY)
         catalog_desc = build_catalog_description()
         system = SYSTEM_PROMPT.format(catalog=catalog_desc)
 
-        # Строим историю для мультиходового диалога
-        chat_history = []
-        for role, msg in history[-10:]:  # последние 10 сообщений
-            chat_history.append({"role": role, "parts": [msg]})
+        messages = [{"role": "system", "content": system}]
+        for role, msg in history[-10:]:
+            messages.append({"role": role, "content": msg})
+        messages.append({"role": "user", "content": text})
 
-        chat = model.start_chat(history=chat_history)
-        response = await chat.send_message_async(f"{system}\n\nВопрос: {text}")
-        return response.text
+        response = await client.chat.completions.create(
+            model="llama-3.1-8b-instant",
+            messages=messages,
+            max_tokens=512,
+            temperature=0.7,
+        )
+        return response.choices[0].message.content
     except Exception as e:
         return f"Ошибка ИИ: {e}"
 
