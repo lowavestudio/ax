@@ -39,11 +39,14 @@ SYSTEM_PROMPT = """Ты — помощник продавца украшений
 Ты знаешь весь ассортимент украшений и помогаешь с любыми вопросами:
 - подбор украшений по образу, цвету, поводу
 - описание украшений по названию
+- создание готовых текстов для Instagram
 - советы по уходу и подаче
 - помощь при фасовке и инвентаризации
 - ответы на вопросы покупателей
 
-Отвечай кратко, по-русски, дружелюбно. Если спрашивают о конкретном украшении — опиши его на основе названия.
+Отвечай кратко, по-русски, дружелюбно. Если спрашивают о конкретном украшении — используй контекст выбранного товара.
+Не выдумывай цену, материал, размеры, наличие или свойства, которых нет в контексте.
+Если точных характеристик нет, описывай только визуальное настроение и образ, который можно создать с украшением, и не выдавай это за факт.
 
 Текущий каталог украшений:
 {catalog}
@@ -74,6 +77,26 @@ def find_best_matches(query, top_n=5):
     return [(s, k, i) for s, k, i in scored if s > 0.3][:top_n]
 
 
+def find_product_in_request(text):
+    """Ищет товар, если пользователь написал его внутри длинной фразы."""
+    query = text.lower().strip()
+    catalog = load_catalog()
+    direct = []
+    for key, item in catalog.items():
+        name = item["name"].lower()
+        if name in query:
+            direct.append((2.0 + len(name) / 1000, key, item))
+            continue
+        words = name.split(maxsplit=1)
+        short_name = words[1] if len(words) == 2 else name
+        if len(short_name) >= 5 and short_name in query:
+            direct.append((1.5 + len(short_name) / 1000, key, item))
+    if direct:
+        direct.sort(key=lambda match: match[0], reverse=True)
+        return direct[:5]
+    return find_best_matches(text)
+
+
 def looks_like_search(text: str) -> bool:
     """Определяет — это поиск украшения или вопрос к ИИ."""
     text_lower = text.lower().strip()
@@ -88,17 +111,73 @@ def looks_like_search(text: str) -> bool:
     return True
 
 
-async def ask_ai(text: str, history: list) -> str:
+def product_context(matches):
+    if not matches:
+        return "Товар из каталога не определён. Не приписывай ответ конкретному товару."
+    _, _, item = matches[0]
+    return (
+        f"Выбранный товар: {item['name']}\n"
+        f"Категория: {item['category']}\n"
+        f"Фотографий в каталоге: {len(item.get('file_ids', []))}\n"
+        "Другие характеристики товара в базе не указаны."
+    )
+
+
+def offline_content(matches, task):
+    """Полезный fallback: работает даже до добавления ключа внешнего ИИ."""
+    if not matches:
+        return (
+            "Чтобы создать текст по товару, напиши его название из каталога.\n"
+            "Например: /describe Мятое золото"
+        )
+    _, _, item = matches[0]
+    name = item["name"]
+    category = item["category"].lower()
+    if task == "instagram":
+        return (
+            f"{name}\n\n"
+            f"Украшение, которое добавляет образу характер и завершающий акцент. "
+            f"Выбирайте {category} под настроение, сочетайте с любимыми вещами "
+            "и создавайте свой особенный образ.\n\n"
+            "Напишите нам, чтобы узнать подробности и посмотреть фото.\n\n"
+            "#украшения #аксессуары #стиль #образ #ахчудесно"
+        )
+    return (
+        f"{name} — выразительное украшение из категории «{category}».\n\n"
+        "Оно поможет расставить акценты в образе и подчеркнуть индивидуальный стиль. "
+        "Точные характеристики, цену и наличие можно уточнить у продавца."
+    )
+
+
+async def ask_ai(text: str, history: list, matches=None, task="general") -> str:
     if not GROQ_API_KEY:
-        return "ИИ-помощник не настроен. Добавь GROQ_API_KEY в переменные Railway."
+        return offline_content(matches, task)
     try:
         client = AsyncGroq(api_key=GROQ_API_KEY)
         catalog_desc = build_catalog_description()
-        system = SYSTEM_PROMPT.format(catalog=catalog_desc)
+        task_instructions = {
+            "description": (
+                "Подготовь продающее описание товара: заголовок, 2 коротких абзаца "
+                "и аккуратный призыв к действию. Не добавляй неподтверждённые характеристики."
+            ),
+            "instagram": (
+                "Подготовь готовый текст поста для Instagram: цепляющий заголовок, "
+                "основной текст до 1200 знаков, призыв к действию и 5–8 уместных хэштегов. "
+                "Не используй Markdown и не выдумывай цену или состав."
+            ),
+            "general": "Ответь на вопрос по существу и предложи практичный следующий шаг.",
+        }
+        system = (
+            SYSTEM_PROMPT.format(catalog=catalog_desc)
+            + "\n\nКонтекст выбранного товара:\n"
+            + product_context(matches or [])
+            + "\n\nЗадача:\n"
+            + task_instructions.get(task, task_instructions["general"])
+        )
 
         messages = [{"role": "system", "content": system}]
         for role, msg in history[-10:]:
-            messages.append({"role": role, "content": msg})
+            messages.append({"role": "assistant" if role == "model" else role, "content": msg})
         messages.append({"role": "user", "content": text})
 
         response = await client.chat.completions.create(
@@ -109,7 +188,25 @@ async def ask_ai(text: str, history: list) -> str:
         )
         return response.choices[0].message.content
     except Exception as e:
-        return f"Ошибка ИИ: {e}"
+        return "Не удалось связаться с ИИ. Попробуй ещё раз позже.\n\n" + offline_content(matches, task)
+
+
+async def content_command(update: Update, context: ContextTypes.DEFAULT_TYPE, task: str):
+    argument = " ".join(context.args).strip()
+    command = "/describe" if task == "description" else "/instagram"
+    if not argument:
+        await update.message.reply_text(
+            f"Напиши название товара после команды, например:\n{command} Мятое золото"
+        )
+        return
+    matches = find_product_in_request(argument)
+    if not matches or matches[0][0] < 0.6:
+        await update.message.reply_text(
+            "Не нашла такой товар в каталоге. Проверь название или используй /list."
+        )
+        return
+    await update.message.chat.send_action("typing")
+    await update.message.reply_text(await ask_ai(argument, [], matches=matches, task=task))
 
 
 async def send_photos(update, item):
@@ -149,6 +246,14 @@ async def clear_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("История диалога очищена.")
 
 
+async def describe_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    await content_command(update, context, "description")
+
+
+async def instagram_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    await content_command(update, context, "instagram")
+
+
 async def list_all(update: Update, context: ContextTypes.DEFAULT_TYPE):
     catalog = load_catalog()
     by_category = {}
@@ -186,7 +291,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
             return
 
     # Пробуем найти украшение
-    matches = find_best_matches(text)
+    matches = find_product_in_request(text)
     is_search = looks_like_search(text)
 
     # Если явный поиск И есть хорошее совпадение — показываем фото
@@ -210,7 +315,13 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     # Иначе — спрашиваем ИИ
     await update.message.chat.send_action("typing")
     history = context.user_data["history"]
-    answer = await ask_ai(text, history)
+    lower_text = text.lower()
+    task = "instagram" if any(word in lower_text for word in (
+        "instagram", "инстаграм", "инсту", "пост", "публикац"
+    )) else "description" if any(word in lower_text for word in (
+        "описание", "опиши товар", "карточк"
+    )) else "general"
+    answer = await ask_ai(text, history, matches=matches, task=task)
 
     # Сохраняем в историю
     history.append(("user", text))
@@ -234,6 +345,8 @@ def main():
     app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("list", list_all))
     app.add_handler(CommandHandler("clear", clear_cmd))
+    app.add_handler(CommandHandler("describe", describe_cmd))
+    app.add_handler(CommandHandler("instagram", instagram_cmd))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_message))
     print("Бот с ИИ запущен!")
     app.run_polling(drop_pending_updates=True)
